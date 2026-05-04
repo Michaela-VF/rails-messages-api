@@ -10,44 +10,19 @@ This is a minimal Ruby on Rails API that:
 
 
 ---
+MODEL(https://guides.rubyonrails.org/active_record_validations.html):
 
-## Setup
+CONTROLLER(https://railsdocs.org/guides/controllers/action_controller_overview.html):
 
-```bash id="q8m1xv"
-bundle install
-rails db:create
-rails db:migrate
-rails server
-```
+ROUTES(https://guides.rubyonrails.org/v7.2.1/routing.html):
+        #“What URLs exist”
 
----
+CONTROLLER: 
+    def action
+        object = Model.method
+        render json: object
+    end
+(https://railsdocs.org/guides/controllers/action_controller_overview.html)
 
-## Testing
-
-```bash id="t4k9lz"
-```
-
----
-
-## Linting
-
-```bash id="w2p7qa"
-bundle exec rubocop
-```
-
----
-
-## Example Endpoints (practice targets)
-
-* POST /users
-* GET /users/:id
-* PATCH /users/:id
-* DELETE /users/:id
-* GET /users?status=active (filtering)
-
----
-
-## Notes
-
-This project is intentionally minimal. 
-Features addition incrementally to focus on understanding core backend patterns rather than framework complexity.
+MODEL(https://guides.rubyonrails.org/active_record_validations.html):
+        #“What data exist”
